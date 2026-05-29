@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 216, 77, 0.12), transparent 32rem),
+    linear-gradient(135deg, #050505 0%, #111113 48%, #050505 100%);
+  color: #f7f2de;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+a {
+  color: #ffd84d;
+}
+
+.page-wrapper,
+.container,
+.container-fluid {
+  color: #f7f2de;
+}
+
+.page-wrapper {
+  padding-top: 2rem;
+}
+
+.card,
+.premium-panel,
+.auth-card,
+.login-card {
+  background: rgba(16, 16, 18, 0.94) !important;
+  border: 1px solid rgba(255, 216, 77, 0.28) !important;
+  color: #f7f2de;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.42);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.card-title,
+.label {
+  color: #ffd84d;
+}
+
+.text-muted {
+  color: #c8c0a2 !important;
+}
+
+.form-label {
+  color: #f7f2de;
+  font-weight: 650;
+}
+
+.form-control {
+  background-color: #0b0b0c;
+  border: 1px solid #373326;
+  color: #fff8df;
+  border-radius: 10px;
+}
+
+.form-control::placeholder {
+  color: #8b846d;
+}
+
+.form-control:focus {
+  background-color: #111113;
+  border-color: #ffd84d;
+  box-shadow: 0 0 0 0.2rem rgba(255, 216, 77, 0.18);
+  color: #fff8df;
+}
+
+.btn-primary,
+.btn-warning,
+.btn-yellow,
+.btn-pink {
+  background-color: #ffd84d !important;
+  border-color: #ffd84d !important;
+  color: #080808 !important;
+  font-weight: 800;
+}
+
+.btn-primary:hover,
+.btn-warning:hover,
+.btn-yellow:hover,
+.btn-pink:hover {
+  background-color: #050505 !important;
+  border-color: #ffd84d !important;
+  color: #ffd84d !important;
+}
+
+.btn-danger {
+  background-color: #151515;
+  border-color: #6d231f;
+  color: #ffb7ad;
+}
+
+.btn-danger:hover {
+  background-color: #32100e;
+  border-color: #ff6b5f;
+  color: #fff;
+}
+
+.btn-success {
+  background-color: #ffd84d;
+  border-color: #ffd84d;
+  color: #080808;
+  font-weight: 800;
+}
+
+.btn-success:hover {
+  background-color: #050505;
+  border-color: #ffd84d;
+  color: #ffd84d;
+}
+
+.btn-secondary {
+  background-color: #2f2f31;
+  border-color: #6c654c;
+  color: #f7f2de;
+}
+
+.loading-text,
+.empty-state {
+  color: #c8c0a2;
+  text-align: center;
+  padding: 3rem 1rem;
+}
